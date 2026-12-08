@@ -1,0 +1,8 @@
+# Generated from cad/soap_caddy.json; re-export from SolidCraft when needed
+*.sc
+*.3mf
+*.step
+*.png
+
+# macOS
+.DS_Store
